@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thanh Hóa trong top 10 chỉ số chuyển đổi số (DTI) cấp tỉnh năm 2025</title>
+<style>
+:root{--red:#9b1c31;--red-dark:#741326;--gold:#d9a62e;--ink:#20242a;--muted:#68717d;--paper:#f7f3eb;--line:#ded8cc;--green:#83b83d;--shadow:0 12px 34px rgba(43,35,25,.08)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+header{background:var(--red);color:#fff;padding:38px max(22px,calc((100vw - 1240px)/2)) 32px;position:relative;overflow:hidden}
+header:after{content:"";position:absolute;width:360px;height:360px;border:1px solid #ffffff26;border-radius:50%;right:-90px;top:-210px;box-shadow:0 0 0 35px #ffffff09,0 0 0 75px #ffffff06}
+h1{font-size:clamp(30px,5vw,54px);line-height:1.08;margin:0 0 14px;max-width:950px;letter-spacing:-1px;position:relative;z-index:1}
+header p{max-width:760px;line-height:1.6;color:#f5e9e4;margin:0;font-size:16px;position:relative;z-index:1}
+.wrap{max-width:1240px;margin:auto;padding:0 22px}.section{padding:34px 0}.section-head{margin-bottom:20px}
+h2{font-size:clamp(24px,3vw,34px);margin:0;letter-spacing:-.6px}.sub{color:var(--muted);font-size:14px;line-height:1.55;max-width:780px;margin:9px 0 0}
+.overview-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.kpi{background:#fff;border:1px solid var(--line);padding:22px 20px;min-height:142px;box-shadow:var(--shadow);position:relative;overflow:hidden;transition:transform .28s,box-shadow .28s,border-color .28s}
+.kpi:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--gold)}
+.kpi:hover{transform:translateY(-5px);box-shadow:0 18px 38px #2b231f24;border-color:var(--gold)}
+.kpi .value{font-size:clamp(30px,4vw,42px);font-weight:800;letter-spacing:-1px;color:var(--red-dark);font-variant-numeric:tabular-nums}
+.kpi .label{font-size:14px;color:var(--muted);margin-top:9px;line-height:1.4}
+.thanhhoa{margin-top:16px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);padding:22px}
+.th-head{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:18px}
+.th-head h3{margin:0;font-size:clamp(25px,3vw,34px);font-weight:900;letter-spacing:1px;color:var(--red-dark);text-transform:uppercase}
+.rank-pill{background:var(--red);color:#fff;padding:12px 18px;font-weight:900;font-size:clamp(16px,2vw,21px);box-shadow:0 5px 14px #9b1c3133}
+.th-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.th-stat{border-top:2px solid var(--line);padding:13px 8px 8px 0;transition:transform .25s,border-color .25s;cursor:default}
+.th-stat:hover{transform:translateY(-5px);border-color:var(--gold)}
+.th-stat strong{display:block;font-size:clamp(25px,3vw,32px);color:var(--red-dark);font-variant-numeric:tabular-nums;transition:color .25s}
+.th-stat:hover strong{color:var(--gold)}.th-stat span{font-size:13px;color:var(--muted);display:block;margin-top:5px}
+.chart-shell{background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);padding:22px}
+.controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:18px 0 12px}
+select,input{font:inherit;border:1px solid #cfc8bb;background:#fff;padding:11px 13px;color:var(--ink);min-height:42px}
+select{min-width:220px}input{min-width:220px;flex:1}.control-note{font-size:12px;color:var(--muted);margin-left:auto}
+.chart-meta{display:flex;gap:18px;flex-wrap:wrap;color:var(--muted);font-size:12px;margin:10px 0 16px}
+.legend{display:inline-flex;align-items:center;gap:7px}.swatch{width:10px;height:10px;background:var(--green);display:inline-block}.line-swatch{width:18px;border-top:2px solid var(--gold);display:inline-block}
+.chart{width:100%;overflow:auto}.chart-row{display:grid;grid-template-columns:minmax(135px,190px) minmax(220px,1fr) 70px;gap:12px;align-items:center;min-height:34px;padding:3px 0;border-bottom:1px solid #f0ede7;transition:background .2s,transform .2s}
+.chart-row:hover{background:#f7f0df;transform:translateX(3px)}.chart-row.highlight{background:#fff8e8}
+.place{font-size:13px;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#414852}
+.track{height:19px;background:#f0eee8;position:relative;min-width:220px}.bar{height:100%;background:var(--green);transition:width .85s cubic-bezier(.2,.7,.2,1),filter .25s;position:relative}
+.chart-row:hover .bar{filter:brightness(1.08)}.highlight .bar{background:var(--red)}
+.track:after{content:"";position:absolute;left:var(--mean);top:-3px;bottom:-3px;width:2px;background:var(--gold);z-index:2;pointer-events:none}
+.score{font-size:12px;font-weight:800;font-variant-numeric:tabular-nums}.axis{display:flex;justify-content:space-between;margin:7px 82px 0 202px;color:#8a8e93;font-size:10px}
+.empty{padding:35px;text-align:center;color:var(--muted)}
+.tooltip{position:fixed;z-index:5;pointer-events:none;background:#252a31;color:#fff;padding:10px 12px;font-size:12px;line-height:1.6;box-shadow:0 6px 20px #0003;display:none;max-width:240px}
+footer{background:#282b30;color:#c9cbd0;padding:18px 22px;text-align:center;font-size:12px}
+@media(max-width:760px){.overview-grid{grid-template-columns:repeat(2,1fr)}.th-stats{grid-template-columns:repeat(2,1fr)}.section-head{display:block}.chart-shell{padding:15px 12px}.chart-row{grid-template-columns:105px minmax(170px,1fr) 58px;gap:8px}.place{font-size:11px}.track{min-width:170px;height:17px}.axis{margin-left:113px;margin-right:66px}.control-note{width:100%;margin:0}header{padding-top:27px}}
+@media(max-width:420px){.kpi{padding:16px 13px;min-height:122px}.kpi .label{font-size:12px}.kpi .value{font-size:30px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+<h1>Thanh Hóa trong top 10 chỉ số chuyển đổi số (DTI) cấp tỉnh năm 2025</h1>
+<p>Toàn cảnh Chỉ số chuyển đổi số cấp tỉnh (DTI) năm 2025, nhìn từ điểm số tổng hợp và ba trụ cột: chính quyền số, kinh tế số, xã hội số.</p>
+</header>
+<main class="wrap">
+<section class="section" id="tong-quan">
+<div class="section-head"><h2>Toàn cảnh bức tranh DTI cấp tỉnh năm 2025</h2><p class="sub">Các chỉ số tổng hợp được tính trực tiếp từ bộ dữ liệu 34 tỉnh, thành phố. Các con số được làm tròn đến 4 chữ số thập phân.</p></div>
+<div class="overview-grid">
+<article class="kpi"><div class="value" data-count="average">0,0000</div><div class="label">Điểm DTI trung bình toàn quốc</div></article>
+<article class="kpi"><div class="value" data-count="places">0</div><div class="label">Tỉnh, thành phố trong bảng dữ liệu</div></article>
+<article class="kpi"><div class="value" data-count="values">0</div><div class="label">Giá trị chỉ số (34 địa phương × 4 chỉ số)</div></article>
+<article class="kpi"><div class="value" data-count="rank">0</div><div class="label">Thứ hạng DTI của Thanh Hóa</div></article>
+</div>
+<div class="thanhhoa">
+<div class="th-head"><h3>Thanh Hóa</h3><div class="rank-pill" id="th-rank">Đang xếp hạng…</div></div>
+<div class="th-stats" id="th-stats"></div>
+</div>
+</section>
+<section class="section" id="xep-hang">
+<div class="section-head"><h2>Biểu đồ xếp hạng chỉ số DTI cấp tỉnh năm 2025</h2><p class="sub">Biểu đồ mặc định sắp xếp tên địa phương theo alphabet. Có thể chọn xếp hạng tổng hợp hoặc xem riêng từng trụ cột. Đường vàng thể hiện mức trung bình của chỉ số đang xem.</p></div>
+<div class="chart-shell">
+<div class="controls">
+<select id="metric" aria-label="Chọn cách hiển thị biểu đồ">
+<option value="" selected disabled hidden>Chọn chỉ số hiển thị</option>
+<option value="rank">Xếp hạng tổng hợp</option>
+<option value="dti">Điểm DTI tổng hợp</option>
+<option value="gov">Chính quyền số</option>
+<option value="economy">Kinh tế số</option>
+<option value="society">Xã hội số</option>
+</select>
+<input id="search" type="search" placeholder="Tìm tỉnh, thành phố…" aria-label="Tìm địa phương">
+<span class="control-note" id="result-count">34 địa phương</span>
+</div>
+<div class="chart-meta"><span class="legend"><i class="swatch"></i> Điểm địa phương</span><span class="legend"><i class="line-swatch"></i> Điểm trung bình</span><span class="legend">Đỏ: Thanh Hóa</span></div>
+<div class="chart" id="chart" aria-live="polite"></div>
+<div class="axis"><span>0,0</span><span>0,2</span><span>0,4</span><span>0,6</span><span>0,8</span><span>1,0</span></div>
+</div>
+</section>
+</main>
+<div class="tooltip" id="tooltip"></div>
+<footer><strong>Nguồn dữ liệu:</strong> Bảng DTI 2025 trên Cổng thông tin DTI (dti.gov.vn).</footer>
+<script>
+const DATA = [
+["Thành phố Hà Nội",0.8879,0.8881,0.9101,0.9404],["Thành phố Hồ Chí Minh",0.8739,0.9010,0.9064,0.9435],["Thành phố Hải Phòng",0.8527,0.8678,0.9011,0.8728],["Thái Nguyên",0.8462,0.8503,0.8878,0.9137],["Thành phố Huế",0.8357,0.9182,0.8962,0.8983],["Thành phố Đồng Nai",0.8349,0.9059,0.8857,0.9290],["Thành phố Bắc Ninh",0.8342,0.8429,0.9068,0.8838],["Thành phố Đà Nẵng",0.8279,0.8725,0.8470,0.8409],["Thanh Hóa",0.8111,0.8604,0.8249,0.8941],["Thành phố Cần Thơ",0.7861,0.8646,0.8667,0.8876],["Lạng Sơn",0.7760,0.8911,0.8450,0.8611],["An Giang",0.7725,0.8479,0.8099,0.8468],["Hưng Yên",0.7707,0.8425,0.8360,0.8398],["Thành phố Quảng Ninh",0.7665,0.8029,0.7818,0.8108],["Tây Ninh",0.7661,0.8527,0.8164,0.8358],["Hà Tĩnh",0.7659,0.8352,0.8185,0.8357],["Vĩnh Long",0.7620,0.8219,0.8069,0.8166],["Đồng Tháp",0.7611,0.8127,0.8064,0.8132],["Ninh Bình",0.7610,0.7835,0.7546,0.7739],["Phú Thọ",0.7543,0.7607,0.8233,0.7926],["Lai Châu",0.7514,0.8468,0.8062,0.8486],["Quảng Ngãi",0.7436,0.8200,0.7361,0.7845],["Điện Biên",0.7429,0.8123,0.7701,0.8199],["Nghệ An",0.7376,0.7905,0.7753,0.7890],["Quảng Trị",0.7321,0.7708,0.8139,0.8585],["Khánh Hòa",0.7301,0.7965,0.7649,0.7882],["Lâm Đồng",0.7280,0.7840,0.7424,0.7677],["Đắk Lắk",0.7275,0.7693,0.7407,0.7780],["Lào Cai",0.7230,0.7926,0.7504,0.7910],["Cà Mau",0.7180,0.8108,0.7274,0.7950],["Sơn La",0.7105,0.8028,0.7798,0.8060],["Tuyên Quang",0.7094,0.8121,0.7552,0.8045],["Gia Lai",0.7008,0.7564,0.7545,0.7726],["Cao Bằng",0.6149,0.6574,0.6281,0.6546]
+].map(function(r,i){return {rank:i+1,name:r[0],dti:r[1],gov:r[2],economy:r[3],society:r[4]};});
+const FIELDS={rank:"dti",dti:"dti",gov:"gov",economy:"economy",society:"society"};
+const LABELS={rank:"DTI tổng hợp",dti:"DTI tổng hợp",gov:"Chính quyền số",economy:"Kinh tế số",society:"Xã hội số"};
+const fmt=function(n){return Number(n).toFixed(4).replace(".",",");};
+const avg=function(k){return DATA.reduce(function(s,d){return s+d[k];},0)/DATA.length;};
+const th=DATA.find(function(d){return d.name==="Thanh Hóa";});
+const el=function(id){return document.getElementById(id);};
+function countUp(node,target,decimals,duration){
+ var start=performance.now();
+ function tick(now){var p=Math.min(1,(now-start)/duration),e=1-Math.pow(1-p,3),v=target*e;node.textContent=decimals?fmt(v):Math.round(v).toLocaleString("vi-VN");if(p<1)requestAnimationFrame(tick);}
+ node.textContent=decimals?fmt(0):"0";requestAnimationFrame(tick);
+}
+function initSummary(){
+ document.querySelectorAll("[data-count]").forEach(function(node){
+  var k=node.dataset.count,target=k==="average"?avg("dti"):k==="places"?DATA.length:k==="values"?DATA.length*4:th.rank,dec=k==="average"?4:0;
+  countUp(node,target,dec,1100);node.addEventListener("mouseenter",function(){countUp(node,target,dec,650);});
+ });
+ el("th-rank").textContent="Xếp thứ "+th.rank+"/34 theo DTI tổng hợp";
+ var stats=[["DTI tổng hợp",th.dti],["Chính quyền số",th.gov],["Kinh tế số",th.economy],["Xã hội số",th.society]];
+ el("th-stats").innerHTML=stats.map(function(s){return '<div class="th-stat" tabindex="0"><strong data-value="'+s[1]+'">0,0000</strong><span>'+s[0]+'</span></div>';}).join("");
+ document.querySelectorAll(".th-stat").forEach(function(card){
+  var n=card.querySelector("strong"),v=Number(n.dataset.value);countUp(n,v,4,1100);
+  var replay=function(){countUp(n,v,4,650);};card.addEventListener("mouseenter",replay);card.addEventListener("focus",replay);
+ });
+}
+var initialAlphabet=true;
+function render(){
+ var mode=initialAlphabet?"alphabet":el("metric").value||"alphabet";
+ var key=mode==="alphabet"?"dti":FIELDS[mode],q=el("search").value.trim().toLocaleLowerCase("vi");
+ var rows=DATA.filter(function(d){return d.name.toLocaleLowerCase("vi").includes(q);});
+ if(mode==="alphabet")rows.sort(function(a,b){return a.name.localeCompare(b.name,"vi");});
+ else rows.sort(function(a,b){return b[key]-a[key]||a.name.localeCompare(b.name,"vi");});
+ var mean=avg(key),modeText=mode==="alphabet"?"Sắp xếp alphabet · điểm DTI tổng hợp":mode==="rank"?"Xếp hạng DTI tổng hợp":"Xếp theo "+LABELS[mode];
+ el("result-count").textContent=rows.length+"/"+DATA.length+" địa phương · "+modeText+" · TB "+fmt(mean);
+ if(!rows.length){el("chart").innerHTML='<div class="empty">Không tìm thấy địa phương phù hợp.</div>';return;}
+ el("chart").innerHTML=rows.map(function(d){
+  var v=d[key],isTH=d.name==="Thanh Hóa";
+  return '<div class="chart-row '+(isTH?"highlight":"")+'" tabindex="0" data-name="'+d.name+'" data-metric="'+LABELS[mode==="alphabet"?"dti":mode]+'" data-value="'+fmt(v)+'"><div class="place" title="'+d.name+'">'+d.name+'</div><div class="track" style="--mean:'+(mean*100)+'%"><div class="bar" data-width="'+(v*100)+'" style="width:0%"></div></div><div class="score">'+fmt(v)+'</div></div>';
+ }).join("");
+ requestAnimationFrame(function(){requestAnimationFrame(function(){document.querySelectorAll(".bar").forEach(function(b){b.style.width=b.dataset.width+"%";});});});
+ document.querySelectorAll(".chart-row").forEach(function(row){
+  function show(){var d=DATA.find(function(x){return x.name===row.dataset.name;});el("tooltip").innerHTML="<strong>"+d.name+"</strong><br>"+row.dataset.metric+": <b>"+row.dataset.value+"</b><br>Chính quyền số: "+fmt(d.gov)+"<br>Kinh tế số: "+fmt(d.economy)+"<br>Xã hội số: "+fmt(d.society);el("tooltip").style.display="block";}
+  row.addEventListener("mouseenter",function(e){show();move(e);});row.addEventListener("mousemove",move);row.addEventListener("mouseleave",function(){el("tooltip").style.display="none";});row.addEventListener("focus",show);row.addEventListener("blur",function(){el("tooltip").style.display="none";});
+ });
+}
+function move(e){var t=el("tooltip"),x=(e.clientX||20)+14,y=(e.clientY||20)+14;if(x+250>innerWidth)x=Math.max(8,x-270);if(y+150>innerHeight)y=Math.max(8,y-160);t.style.left=x+"px";t.style.top=y+"px";}
+el("metric").addEventListener("change",function(){initialAlphabet=false;render();});
+el("search").addEventListener("input",render);
+initSummary();render();
+</script>
+</body>
+</html>
